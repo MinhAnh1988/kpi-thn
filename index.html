@@ -2,7 +2,7 @@
 <style>html,body{margin:0;height:100%;font-family:system-ui,sans-serif}iframe{border:0;width:100%;height:100%;display:block}p{padding:24px}</style>
 <body><script>
 // Dán địa chỉ web app Google (kết thúc bằng /exec) vào giữa hai dấu nháy.
-const WEB = '';
+const WEB = 'https://script.google.com/macros/s/AKfycbzx1iu-jPux8jzVbRHgts700bwq55ca87pdFzazv6x710LgBU6udqQdKIsBeVYWgR6jUA/exec';
 if (/^https:\/\/script\.google\.com\/.+\/exec$/.test(WEB)) {
   const f = document.createElement('iframe'); f.src = WEB; f.title = 'KPI'; document.body.append(f);
 } else {
