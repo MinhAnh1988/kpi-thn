@@ -1,0 +1,11 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Dashboard điều hành kinh doanh</title>
+<style>html,body{margin:0;height:100%;font-family:system-ui,sans-serif}iframe{border:0;width:100%;height:100%;display:block}p{padding:24px}</style>
+<body><script>
+// Dán địa chỉ web app Google (kết thúc bằng /exec) vào giữa hai dấu nháy.
+const WEB = 'https://script.google.com/macros/s/AKfycbz6jMjlinOCVRGzS9jBK9X2eC0DW0FPHI86D_rsDTcMS8CT707uNOypF4sg8HJRCCrNHQ/exec';
+if (/^https:\/\/script\.google\.com\/.+\/exec$/.test(WEB)) {
+  const f = document.createElement('iframe'); f.src = WEB; f.title = 'Dashboard điều hành kinh doanh'; document.body.append(f);
+} else {
+  document.body.append(Object.assign(document.createElement('p'), {textContent: 'Trang chưa được gắn địa chỉ web.'}));
+}
+</script>
